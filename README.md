@@ -230,9 +230,7 @@ plot_training_history(history, save_path='training_curves.png')
 4. Tan & Le - EfficientNet (2019)
 5. Jocher et al. - YOLOv5 (2020)
 
-## 📄 License
 
-This project is for academic use only (APS360 course project).
 
 ## 🙏 Acknowledgments
 
